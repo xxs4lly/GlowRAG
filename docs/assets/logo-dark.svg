@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="112" viewBox="0 0 460 112" fill="none" role="img" aria-label="GlowRAG">
+  <title>GlowRAG</title>
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb7185"/>
+      <stop offset="1" stop-color="#be185d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fcd34d"/>
+      <stop offset="1" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2 2) scale(3.4)">
+    <path d="M11 13.2V8.4c0-.7.3-1.3.9-1.7l5.3-3.9c.8-.6 1.8 0 1.8.9v9.5Z" fill="url(#glow)"/>
+    <path d="M9.4 14.6h11.2v5.2H9.4z" fill="url(#gold)"/>
+    <path d="M8 21h14v7.2c0 .7-.6 1.3-1.3 1.3H9.3c-.7 0-1.3-.6-1.3-1.3Z" fill="url(#glow)"/>
+    <path d="M25.5 4.2c.3 2.2 1.1 3 3.3 3.3-2.2.3-3 1.1-3.3 3.3-.3-2.2-1.1-3-3.3-3.3 2.2-.3 3-1.1 3.3-3.3Z" fill="#f59e0b"/>
+    <path d="M5 11.4c.2 1.3.7 1.8 2 2-1.3.2-1.8.7-2 2-.2-1.3-.7-1.8-2-2 1.3-.2 1.8-.7 2-2Z" fill="#fb7185"/>
+  </g>
+  <text x="124" y="66" fill="#f4f4f5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">glowrag</text>
+  <text x="127" y="93" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="0.5">makeup advice that shows its sources</text>
+</svg>
