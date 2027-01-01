@@ -1,0 +1,64 @@
+{"id": "q01", "split": "dev", "answerable": true, "question": "Matte foundation for oily skin under $20"}
+{"id": "q02", "split": "dev", "answerable": true, "question": "Eyeliner that stays on watery eyes"}
+{"id": "q03", "split": "dev", "answerable": true, "question": "Lipstick that does not dry out my lips"}
+{"id": "q04", "split": "dev", "answerable": true, "question": "Mascara that holds a curl on straight lashes"}
+{"id": "q05", "split": "dev", "answerable": true, "question": "Concealer for dark circles that does not crease"}
+{"id": "q06", "split": "dev", "answerable": true, "question": "Natural looking brow pencil for sparse eyebrows"}
+{"id": "q07", "split": "dev", "answerable": true, "question": "Pigmented eyeshadow palette under $25"}
+{"id": "q08", "split": "dev", "answerable": true, "question": "Cream blush that looks natural"}
+{"id": "q09", "split": "dev", "answerable": true, "question": "Lightweight BB cream for everyday wear"}
+{"id": "q10", "split": "dev", "answerable": true, "question": "Setting powder without white cast"}
+{"id": "q11", "split": "dev", "answerable": false, "question": "What is the capital of Australia?"}
+{"id": "q12", "split": "dev", "answerable": false, "question": "Which laptop should I buy for video editing?"}
+{"id": "q13", "split": "dev", "answerable": false, "question": "Recommend a good nail polish remover"}
+{"id": "q14", "split": "dev", "answerable": false, "question": "Foundation under $0.50"}
+{"id": "q15", "split": "test", "answerable": true, "question": "Full coverage foundation that covers acne scars"}
+{"id": "q16", "split": "test", "answerable": true, "question": "Foundation that does not look cakey on dry skin"}
+{"id": "q17", "split": "test", "answerable": true, "question": "Lightweight foundation for mature skin with wrinkles"}
+{"id": "q18", "split": "test", "answerable": true, "question": "Foundation that lasts all day in hot and humid weather"}
+{"id": "q19", "split": "test", "answerable": true, "question": "Foundation for sensitive skin that will not cause breakouts"}
+{"id": "q20", "split": "test", "answerable": true, "question": "Foundation shade for very fair skin"}
+{"id": "q21", "split": "test", "answerable": true, "question": "Foundation for deep skin tones"}
+{"id": "q22", "split": "test", "answerable": true, "question": "Tinted moisturizer with sun protection"}
+{"id": "q23", "split": "test", "answerable": true, "question": "Waterproof eyeliner that won't smudge on hooded eyes"}
+{"id": "q24", "split": "test", "answerable": true, "question": "Liquid eyeliner with a fine tip for beginners"}
+{"id": "q25", "split": "test", "answerable": true, "question": "Eyeliner that is easy to remove at the end of the day"}
+{"id": "q26", "split": "test", "answerable": true, "question": "Gel eyeliner pencil that glides on smoothly"}
+{"id": "q27", "split": "test", "answerable": true, "question": "Colorful eyeliner for a party look"}
+{"id": "q28", "split": "test", "answerable": true, "question": "Eyeliner under $10 that does not fade"}
+{"id": "q29", "split": "test", "answerable": true, "question": "Mascara for sensitive eyes and contact lens wearers"}
+{"id": "q30", "split": "test", "answerable": true, "question": "Volumizing mascara that does not clump"}
+{"id": "q31", "split": "test", "answerable": true, "question": "Waterproof mascara that survives crying"}
+{"id": "q32", "split": "test", "answerable": true, "question": "Mascara that does not flake under the eyes"}
+{"id": "q33", "split": "test", "answerable": true, "question": "Mascara under $10 for short lashes"}
+{"id": "q34", "split": "test", "answerable": true, "question": "Tubing mascara that comes off with warm water"}
+{"id": "q35", "split": "test", "answerable": true, "question": "Long lasting lipstick that survives eating and drinking"}
+{"id": "q36", "split": "test", "answerable": true, "question": "Nude lipstick for everyday use"}
+{"id": "q37", "split": "test", "answerable": true, "question": "Red lipstick that does not bleed"}
+{"id": "q38", "split": "test", "answerable": true, "question": "Lip gloss that is not sticky"}
+{"id": "q39", "split": "test", "answerable": true, "question": "Matte lipstick under $15"}
+{"id": "q40", "split": "test", "answerable": true, "question": "Lip stain that lasts for hours"}
+{"id": "q41", "split": "test", "answerable": true, "question": "Concealer that covers tattoos or birthmarks"}
+{"id": "q42", "split": "test", "answerable": true, "question": "Concealer under $15 with good coverage"}
+{"id": "q43", "split": "test", "answerable": true, "question": "Creamy concealer for dry under eyes"}
+{"id": "q44", "split": "test", "answerable": true, "question": "Setting powder that controls shine"}
+{"id": "q45", "split": "test", "answerable": true, "question": "Pressed powder for touch ups during the day"}
+{"id": "q46", "split": "test", "answerable": true, "question": "Setting spray that keeps makeup on all day"}
+{"id": "q47", "split": "test", "answerable": true, "question": "Primer that hides large pores"}
+{"id": "q48", "split": "test", "answerable": true, "question": "Shimmery eyeshadow without fallout"}
+{"id": "q49", "split": "test", "answerable": true, "question": "Matte neutral eyeshadow palette for work"}
+{"id": "q50", "split": "test", "answerable": true, "question": "Blush that lasts all day on fair skin"}
+{"id": "q51", "split": "test", "answerable": true, "question": "Bronzer that does not look orange"}
+{"id": "q52", "split": "test", "answerable": true, "question": "Highlighter with a subtle glow instead of glitter"}
+{"id": "q53", "split": "test", "answerable": true, "question": "Brow gel that keeps unruly eyebrows in place"}
+{"id": "q54", "split": "test", "answerable": true, "question": "Waterproof brow product for swimming"}
+{"id": "q55", "split": "test", "answerable": false, "question": "How do I change a flat tire?"}
+{"id": "q56", "split": "test", "answerable": false, "question": "Who won the 2018 World Cup?"}
+{"id": "q57", "split": "test", "answerable": false, "question": "Best running shoes for flat feet"}
+{"id": "q58", "split": "test", "answerable": false, "question": "Can you write a Python function that sorts a list?"}
+{"id": "q59", "split": "test", "answerable": false, "question": "Which shampoo helps with dandruff?"}
+{"id": "q60", "split": "test", "answerable": false, "question": "What dose of ibuprofen is safe for a headache?"}
+{"id": "q61", "split": "test", "answerable": false, "question": "Recommend a perfume that smells like vanilla"}
+{"id": "q62", "split": "test", "answerable": false, "question": "Mascara under $0.25"}
+{"id": "q63", "split": "test", "answerable": false, "question": "Which electric toothbrush has the longest battery life?"}
+{"id": "q64", "split": "test", "answerable": false, "question": "What time does the nearest Sephora close today?"}
