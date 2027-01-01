@@ -1,0 +1,17 @@
+{
+  "generator": "qwen2.5:7b",
+  "splits": [
+    {
+      "split": "dev",
+      "answered when it should": "10/10",
+      "declined when it should": "4/4",
+      "median_ms": 2952
+    },
+    {
+      "split": "test",
+      "answered when it should": "39/40",
+      "declined when it should": "9/10",
+      "median_ms": 3332
+    }
+  ]
+}
