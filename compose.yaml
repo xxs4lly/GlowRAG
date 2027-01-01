@@ -1,0 +1,31 @@
+# Local stack. Ports bind to loopback only, which is why a fixed database password is fine here.
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_USER: glowrag
+      POSTGRES_PASSWORD: glowrag
+      POSTGRES_DB: glowrag
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["db:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "glowrag"]
+      interval: 2s
+      retries: 30
+
+  app:
+    build: .
+    depends_on:
+      db: { condition: service_healthy }
+    environment:
+      GLOWRAG_DATABASE_URL: postgresql://glowrag:glowrag@db:5432/glowrag
+      GLOWRAG_LLM_BASE_URL: ${GLOWRAG_LLM_BASE_URL:-}
+      GLOWRAG_LLM_MODEL: ${GLOWRAG_LLM_MODEL:-qwen2.5:7b}
+      GLOWRAG_LLM_API_KEY: ${GLOWRAG_LLM_API_KEY:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["cache:/cache"]
+
+volumes:
+  db:
+  cache:
