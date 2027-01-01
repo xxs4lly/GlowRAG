@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Makeup recommendations grounded in real reviews.">
+    <title>GlowRAG</title>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" type="module"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"><img src="/icon.svg" alt="" width="34" height="34">glowrag</a>
+      <p id="corpus"></p>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1>What are you looking for?</h1>
+        <p>Every pick quotes the reviews behind it. No evidence, no answer.</p>
+      </section>
+
+      <form id="ask">
+        <div class="search">
+          <label class="hidden" for="question">Your question</label>
+          <input id="question" name="question" type="search" minlength="3" maxlength="300" required
+            autocomplete="off" placeholder="A matte foundation for oily skin under $20">
+          <button type="submit">Ask</button>
+        </div>
+        <div class="filters">
+          <label>Category <select id="category"><option value="">Any</option></select></label>
+          <label>Reviewer skin <select id="skin"><option value="">Any</option></select></label>
+          <label>Max price
+            <span class="money">$<input id="price" type="number" min="1" max="10000" step="any"
+              placeholder="Any"></span>
+          </label>
+        </div>
+      </form>
+
+      <div id="examples" aria-label="Example questions"></div>
+      <div id="result" aria-live="polite"></div>
+    </main>
+
+    <footer>Reviews are opinions, not medical advice. Prices are a 2023 snapshot in US dollars.</footer>
+  </body>
+</html>
