@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+
+# These hold review text, which this repository does not redistribute.
+evals/pool.jsonl
+evals/answers.jsonl
