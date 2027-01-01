@@ -7,7 +7,7 @@ COPY README.md LICENSE ./
 COPY src ./src
 RUN uv sync --frozen --no-dev --no-editable
 
-FROM python:3.12-slim-trixie
+FROM python:3.15-slim-trixie
 RUN useradd --create-home --uid 10001 glowrag && install -d -o glowrag /cache
 COPY --from=build /app/.venv /app/.venv
 ENV PATH=/app/.venv/bin:$PATH GLOWRAG_CACHE_DIR=/cache
